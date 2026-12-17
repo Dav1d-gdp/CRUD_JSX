@@ -1,4 +1,4 @@
-import { useState } from "react";
+const { useState } = React;
 
 function App() {
   const [itens, setItens] = useState([]);
@@ -73,4 +73,5 @@ function App() {
   );
 }
 
-export default App;
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(<App />);
